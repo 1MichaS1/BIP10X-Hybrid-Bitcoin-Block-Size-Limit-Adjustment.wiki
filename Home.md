@@ -218,15 +218,14 @@ new protocol version.
 
 # Other Solutions Considered
 
-* BIP100 (v0.8.1) by Jeff Garzik, http://gtf.org/garzik/bitcoin/BIP100­-blocksizechangeproposal.pdf 
-* BIP101 by Gavin Andresen, https://github.com/bitcoin/bips/blob/master/bip­-0101.mediawiki 
-* BIP102 by Jeff Garzik, https://github.com/bitcoin/bips/pull/173/files 
-* BIP103(?) by Pieter Wuille, https://gist.github.com/sipa/c65665fc360ca7a176a6 
-* “BIP1xx ­ Dynamically Controlled Bitcoin Block Size Max Cap” by Upal Chakraborty, https://github.com/UpalChakraborty/bips/blob/master/BIP­DynamicMaxBlockSize.mediawiki
+* BIP100 (v0.8.1) by Jeff Garzik, http://gtf.org/garzik/bitcoin/BIP100-blocksizechangeproposal.pdf 
+* BIP101 by Gavin Andresen, https://github.com/bitcoin/bips/blob/master/bip-0101.mediawiki
+* BIP102 by Jeff Garzik, https://github.com/bitcoin/bips/pull/173/files
+* BIP103(?) by Pieter Wuille, https://gist.github.com/sipa/c65665fc360ca7a176a6
+* “BIP1xx ­ Dynamically Controlled Bitcoin Block Size Max Cap” by Upal Chakraborty, https://github.com/UpalChakraborty/bips/blob/master/BIP-DynamicMaxBlockSize.mediawiki
 * “Elastic block cap with rollover penalties” by Meni Rosenfeld, https://bitcointalk.org/index.php?topic=1078521.0
 
 Further References:
 
-* “Bitcoin Network Capacity Analysis – Part 4: Simulating Practical Capacity” ­- https://tradeblock.com/blog/bitcoin­-network­-capacity­-analysis­-part­-4­-simulating­-practical­-capacity 
-* A summary of block size hard fork proposals, https://lists.linuxfoundation.org/pipermail/bitcoin­-dev/2015­-July/009808.html
-
+* “Bitcoin Network Capacity Analysis – Part 4: Simulating Practical Capacity” ­- https://tradeblock.com/blog/bitcoin-network-capacity-analysis-part-4-simulating-practical-capacity
+* A summary of block size hard fork proposals, https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-July/009808.html
