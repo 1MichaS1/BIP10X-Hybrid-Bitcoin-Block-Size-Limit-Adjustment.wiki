@@ -2,6 +2,7 @@
 ### [Version 0.1 / 2 Sept 2015 → Version 0.2 / 4 Sept 2015]
 
 # Abstract
+
 This BIP proposes replacing the fixed one megabyte block size limit with a dynamically controlled
 block size limit that may increase or slowly decrease in 1 week intervals, depending on different
 criteria and constrains. These are:
@@ -71,22 +72,22 @@ average actual block size, or to vote for “no change” relative to the week b
 The effective vote is the median (50% quantile) of all 1008 miner votes.
 
 Special: An 80% majority (20% or 80% quantile respectively) has the power to “boost” the long­
-term growth (or decline) rate by a speed­up factor of 2 (see “Part 3” below).
+term growth (or decline) rate by a speed­-up factor of 2 (see “Part 3” below).
 
 ## Part 2: Average Actual Block Size During the Voting Period
 
 The protocol checks the miner votes against the actual block size during the same voting interval. If 
 the discrepancy is too large, the protocol overrules the votes by “forcing” them into a carefully 
-designed tolerance­interval (defined by two constant factors) around the average actual block size.
+designed tolerance­ interval (defined by two constant factors) around the average actual block size.
 
 ## Part 3: Long-Term Constraints on BlockSizeLimit's Evolution
 
 The miner vote (i.e. the possibly “corrected” vote acc. to “Part 2”) is further constrained to avoid a 
-too fast growth or decline. For this, the past long­term average block size limit (roughly 1­2 year 
+too fast growth or decline. For this, the past long­-term average block size limit (roughly 1­2 year 
 average, determined by simple exponential window averaging with 62.5 weeks “eff. window 
 length”) is taken into account, and the new BlockSizeLimit is forced to respect the min/max growth rates of +41% p.a / ­8% p.a. (i.e. factor x2 each 2 years, factor x0.5 each 8 years).
 
-In case of 80% vote majority, more relaxed constraints are applied to the long­term evolution: In 
+In case of 80% vote majority, more relaxed constraints are applied to the long­-term evolution: In 
 this case the limits are +100% p.a / ­16% p.a. (i.e. factor x2 each 1 years, factor x0.5 each 4 years).
 
 ## Part 4: Absolute Limits on the BlockSizeLimit
@@ -104,7 +105,7 @@ BlockSizeLimit by up to a factor of 4. The occurrence of such “overbooked” b
 and even stricter to only 10% for blocks more than 2 times above BlockSizeLimit (exponentially 
 averaged over roughly 3­5 months).
 
-Counter­incentive: Miners have to burn (spend to unspendable address) 25% of TX fees attributed 
+Counter­-incentive: Miners have to burn (spend to unspendable address) 25% of TX fees attributed 
 to transactions in excess of the BlockSizeLimit (detailed formula available in the full spec).
 
 ## Part 6: Signaling in the Block Header's Version Number Field
@@ -130,7 +131,7 @@ chosen 2 weeks (2016 blocks) as the difficulty adjustment interval.
 need) for “tactical voting”, which would reduce fairness and bring undesired elements of gamble 
 into the voting process. Threshold=50% is chosen because this is the BlockSizeLimit that is not too 
 large for 50% of voters and not too small for 50% of voters, hence most fair. 80% majority for 
-stretching the limits of long­term growth (or decline) beyond the normal limits is chosen to keep a 
+stretching the limits of long­-term growth (or decline) beyond the normal limits is chosen to keep a 
 door open for faster evolution, if needed, while making abuse difficult.
 
 ## Rationale Part 2: Average Actual Block Size During the Voting Period
@@ -152,10 +153,10 @@ possibility to decrease BlockSizeLimit for whatever reason. However, times of lo
 pre­maturely cause a too quick decline that makes it difficult to later come back to the original 
 value, hence the decline rate is limited much stricter than the growth rate (factor 2 is only achieved 
 in 8 instead of 2 years). The ­16% decline rate for 80% miner majority realizes the same factor 2 
-speed­up (relative to 50% majority) as for the growth rate case.
+speed­-up (relative to 50% majority) as for the growth rate case.
 
 This is the strongest constraint, it potentially overrules the previous miners' decisions, thereby 
-avoiding miner abuse and allowing long­term _planning security_ – no sudden surprises are possible, 
+avoiding miner abuse and allowing long­-term _planning security_ – no sudden surprises are possible, 
 because BlockSizeLimit can only evolve at limited pace and in small steps. This is of advantage for 
 miners and other stake holders and thereby beneficial for the Bitcoin eco­system as a whole.
 
@@ -171,7 +172,7 @@ This mechanism introduces a certain degree of elasticity to avoid being “helpl
 amount of transaction volume is unexpectedly hitting the Bitcoin network.
 
 The max overbooking factor (x4), the limit on blocks allowed to be “overbooked” (10%, 30%)  and 
-the counter­incentive (proof of burn of 25% of “excess” TX fees) are introduced to avoid abuse and 
+the counter­-incentive (proof of burn of 25% of “excess” TX fees) are introduced to avoid abuse and 
 to really make sure that the nominal BlockSizeLimit is obeyed under all normal circumstances.
 
 The decision to burn these bitcoins instead of making them available to later miners by a “rollover 
@@ -182,7 +183,7 @@ avoid reducing the overall miner rewards by burning some TX fees.
 
 ## Rationale Part 6: Signaling in the Block Header's Version Number Field
 
-The signaling format is fully specified in bit­exact manner, it is simple and yet very efficient in usage
+The signaling format is fully specified in bit­-exact manner, it is simple and yet very efficient in usage
 of bit space in the block header.
 
 The reason for putting all information of this BIP (particularly the votes) into the header is given by 
@@ -190,7 +191,7 @@ Gavin Andresen in his BIP101 proposal's comment on BIP100:
 
 _“[...] [Having BIP100's vote in the coinbase scriptSig] is more complex to implement [than BIP101's solution to only have a modification in the header], because [with BIP100] the maximum allowed size _
 _for a block depends on information contained in coinbase transactions from previous blocks (which may_
-_not be immediately known if block contents are being fetched out­-of­-order in a 'headers­first' mode)”_
+_not be immediately known if block contents are being fetched out­-of­-order in a 'headers­-first' mode)”_
 
 With this BIP's approach to include the vote (and other new infos) in the header's version number 
 field, this disadvantage is avoided.
@@ -201,7 +202,7 @@ effects.
 
 # Compatibility
 
-This is a hard­forking change to the Bitcoin protocol. Anybody running code that fully validates 
+This is a hard­-forking change to the Bitcoin protocol. Anybody running code that fully validates 
 blocks must upgrade before the activation time to be able to work on the miner majority's longest 
 chain.
 
