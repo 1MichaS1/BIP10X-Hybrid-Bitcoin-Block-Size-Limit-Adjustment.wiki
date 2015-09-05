@@ -2,7 +2,6 @@
 ### [Version 0.1 / 2 Sept 2015 → Version 0.2 / 4 Sept 2015]
 
 # Abstract
-
 This BIP proposes replacing the fixed one megabyte block size limit with a dynamically controlled
 block size limit that may increase or slowly decrease in 1 week intervals, depending on different
 criteria and constrains. These are:
@@ -14,8 +13,7 @@ criteria and constrains. These are:
 
 _**This document only gives a brief overview with no implementation details.**_
 
-_More details with concrete implementation guidelines, formulas, illustrative figures, simulation_
-_code, simulation results, and with more detailed rationale on all design choices, can be found here:_
+_More details with concrete implementation guidelines, formulas, illustrative figures, simulation code, simulation results, and with more detailed rationale on all design choices, can be found here:_
 
 * Announcement on bitcointalk.org (last up-to-date version will be linked from here): https://bitcointalk.org/index.php?topic=1166970.0
 
