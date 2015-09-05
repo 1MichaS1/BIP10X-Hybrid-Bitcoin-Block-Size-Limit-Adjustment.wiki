@@ -1,6 +1,4 @@
-# A Hybrid Mechanism for Adaptively
-# Adjusting Bitcoin's Block Size Limit
-# [BIP10X]
+# A Hybrid Mechanism for Adaptively Adjusting Bitcoin's Block Size Limit [BIP10X]
 # – Short Overview –
 ## [Version 0.1 / 2 Sept 2015 → Version 0.2 / 4 Sept 2015]
 
